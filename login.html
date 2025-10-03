@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ClanHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="login-container">
+            <h1>Login or Sign Up</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email-input">Email</label>
+                    <input type="email" id="email-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="password-input">Password</label>
+                    <input type="password" id="password-input" required>
+                </div>
+                <div class="button-group">
+                    <button type="button" id="login-button">Sign In</button>
+                    <button type="button" id="signup-button">Sign Up</button>
+                </div>
+            </form>
+            <p id="message-display"></p>
+        </div>
+        
+        <div id="logout-container" style="display: none;">
+            <p>You are already logged in.</p>
+            <button id="logout-button">Logout</button>
+        </div>
+    </div>
+    
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>

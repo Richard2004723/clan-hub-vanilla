@@ -1,0 +1,145 @@
+/* css/style.css */
+body {
+    background-color: #0c0a09;
+    color: #e5e7eb;
+    font-family: 'Inter', sans-serif, system-ui;
+    margin: 0;
+    padding: 2rem;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(22, 163, 222, 0.15) 0%, rgba(12, 10, 9, 0) 70%);
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem;
+    background-color: rgba(17, 24, 39, 0.5);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+}
+
+.form-group {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #9ca3af;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: rgba(31, 41, 55, 0.5);
+    border: 1px solid #4b5563;
+    border-radius: 4px;
+    color: white;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #22d3ee;
+    box-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+}
+
+button {
+    flex-grow: 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(to right, #16a3b2, #0ea5e9);
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+}
+
+#message-display {
+    margin-top: 1rem;
+    color: #67e8f9;
+}
+
+/* Add this to the end of css/style.css */
+
+#clan-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.clan-card {
+    background-color: rgba(17, 24, 39, 0.5);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.clan-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 255, 255, 0.5);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.clan-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.clan-card .card-content {
+    padding: 1.5rem;
+}
+
+.clan-card h2 {
+    margin-top: 0;
+    color: #fff;
+}
+
+.clan-card p {
+    color: #d1d5db;
+    font-size: 0.9rem;
+}
+
+.clan-card .achievements {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0, 255, 255, 0.2);
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+.clan-card .achievements strong {
+    color: #67e8f9;
+}
